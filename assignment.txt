@@ -1,0 +1,4 @@
+I learned that GitHub repositories store project files and their history.
+Branches let us work on changes separately without changing the main branch.
+Pull requests help review changes before merging them into main.
+After merging, the main branch contains the approved updates.
